@@ -13,7 +13,7 @@ export default function Hero() {
       <div className="relative aspect-[16/10] w-full overflow-hidden lg:hidden">
         <img
           src="/images/baruck-fotos-03.jpeg"
-          alt={`Caminhão guincho em atendimento na estrada em ${businessInfo.cityState}`}
+          alt="Caminhão guincho em atendimento no Rio de Janeiro - RJ"
           className="h-full w-full object-cover object-[58%_center]"
           loading="eager"
         />
@@ -40,18 +40,18 @@ export default function Hero() {
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#E51920]/40 bg-[#E51920]/10 px-3.5 py-1.5">
             <span className="h-2 w-2 animate-pulse rounded-full bg-[#E51920]" />
             <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-red-200 sm:text-xs">
-              Atendimento 24 horas • {businessInfo.cityState}
+              Atendimento 24 horas • Rio de Janeiro - RJ
             </span>
           </div>
 
           <h1 className="font-['Montserrat',sans-serif] text-[34px] font-black leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Guincho 24 Horas na{' '}
-            <span className="text-[#E51920]">{businessInfo.city}</span>
+            Guincho 24 Horas no{' '}
+            <span className="text-[#E51920]">Rio de Janeiro - RJ</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-sm leading-relaxed text-neutral-200 sm:text-base lg:text-lg">
-            Atendimento rápido e seguro para carros, motos e utilitários na Taquara,
-            Jacarepaguá e região. Solicite seu orçamento pelo WhatsApp.
+            Atendimento rápido e seguro para carros, motos e utilitários em todo o
+            Rio de Janeiro. Solicite seu orçamento pelo WhatsApp.
           </p>
 
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
